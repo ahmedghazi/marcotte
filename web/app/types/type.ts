@@ -4,7 +4,7 @@ export type ImageProps = {
   width: number;
   height: number;
   align?: "left" | "center" | "right" | undefined;
-
+  offsetX?: string;
   overlay?: {
     src: string;
     width: number;

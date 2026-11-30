@@ -10,7 +10,7 @@ type Props = {
   onLoad?: () => void;
 };
 const Figure = ({ data, onLoad }: Props) => {
-  const { index, src, width, height, align, overlay } = data;
+  const { index, src, width, height, align, overlay, offsetX } = data;
   const { ref, isInView } = useInView();
   const [displayOverlay, setDisplayOverlay] = useState<boolean>(false);
 
@@ -23,13 +23,13 @@ const Figure = ({ data, onLoad }: Props) => {
     };
   }, [isInView]);
   // first image is the LCP: load it right away, let the browser lazy-load the rest
-  const loading = index === 0 ? "eager" : "lazy";
+  const loading = index === 1 ? "eager" : "lazy";
   return (
     <figure
       ref={ref}
       className='image snap'
-      data-idx={index + 1}
-      id={`image-${index + 1}`}>
+      data-idx={index}
+      id={`image-${index}`}>
       <Image
         className={clsx(
           "visual",
@@ -41,8 +41,11 @@ const Figure = ({ data, onLoad }: Props) => {
         width={width}
         height={height}
         loading={loading}
-        fetchPriority={index === 0 ? "high" : "auto"}
+        fetchPriority={index === 1 ? "high" : "auto"}
         onLoad={onLoad}
+        style={{
+          transform: offsetX ? `translateX(${offsetX}%)` : "none",
+        }}
       />
       {/* {overlay && <div>{overlay.x}</div>} */}
       {overlay && (

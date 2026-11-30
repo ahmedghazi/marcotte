@@ -12,18 +12,17 @@ type Props = {
 const Images = ({ data }: Props) => {
   // others are lazy, so only wait for the first (visible) image before revealing
   const [loaded, setLoaded] = useState<boolean>(false);
-  console.log(data);
 
   return (
     <div className={clsx("images", loaded && "is-loaded")}>
       <WheelScroller>
         <div className='h-screen start'></div>
 
-        {data?.map((item: ImageProps, i: number) => (
+        {data?.map((item: ImageProps) => (
           <Figure
-            key={i}
-            data={{ ...item, index: i }}
-            onLoad={i === 0 ? () => setLoaded(true) : undefined}
+            key={item.index}
+            data={{ ...item, index: item.index }}
+            onLoad={item.index === 1 ? () => setLoaded(true) : undefined}
           />
         ))}
       </WheelScroller>

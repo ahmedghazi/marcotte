@@ -2,13 +2,10 @@
 import clsx from "clsx";
 import Image from "next/image";
 import React, { useEffect, useRef, useState } from "react";
+import { ImageProps } from "../types/type";
 
 type Props = {
-  data: {
-    src: string;
-    width: number;
-    height: number;
-  }[];
+  data: ImageProps[];
 };
 
 const Dock = ({ data }: Props) => {
@@ -52,6 +49,7 @@ const Dock = ({ data }: Props) => {
 
   const _goTo = (idx: number) => {
     const element = document.getElementById(`image-${idx}`);
+    console.log(idx, element);
     if (element) {
       element.scrollIntoView();
     }
@@ -63,10 +61,10 @@ const Dock = ({ data }: Props) => {
       <ul>
         {data?.map((item, i) => (
           <li
-            className={clsx("dock-item", active === i + 1 && "is-active")}
-            key={i}
-            onClick={() => _goTo(i + 1)}
-            onMouseEnter={() => _goTo(i + 1)}>
+            className={clsx("dock-item", active === item.index && "is-active")}
+            key={item.index}
+            onClick={() => _goTo(item.index)}
+            onMouseEnter={() => _goTo(item.index)}>
             <Image
               src={item.src}
               alt=''

@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer>
       <div className='inner'>
-        <p>Aïdan Marcotte is a florist based in Paris</p>
+        <p>Aïdan Marcotte is a florist based in Paris.</p>
         <ul className='flex'>
           <li>
             <a
