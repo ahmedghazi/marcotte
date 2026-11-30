@@ -5,7 +5,7 @@ const jsonLd = {
   "@type": "Florist",
   "@id": `${website.url}/#florist`,
   name: website.title,
-  description: website.summary,
+  description: `${website.summary} ${website.about}`,
   url: website.url,
   image: website.image,
   email: website.email,
@@ -19,7 +19,11 @@ const jsonLd = {
     addressRegion: website.region,
     addressCountry: website.country,
   },
-  areaServed: [website.city, website.region],
+  areaServed: [
+    { "@type": "City", name: website.city },
+    { "@type": "AdministrativeArea", name: website.region },
+    { "@type": "Country", name: "France" },
+  ],
   knowsLanguage: website.languages,
   makesOffer: website.services.map((name) => ({
     "@type": "Offer",

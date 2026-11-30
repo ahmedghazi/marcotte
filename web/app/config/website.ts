@@ -4,9 +4,9 @@ const website = {
   titleAlt: "Marcotte", // Title for JSONLD
   description: "Aïdan Marcotte —  Floral Design — Florist in Paris",
   headline: "Marcotte - Agence de communication digitale", // Headline for schema.org JSONLD
-  url: "https://mathieu-breliere-snowy.vercel.app", // Domain of your site. No trailing slash!
+  url: "https://marcotte.fr", // Domain of your site. No trailing slash!
   image:
-    "https://mathieu-breliere-snowy.vercel.app/media/flowers-optim/Marcotte_Flowers_1-optim.webp", // Used for SEO
+    "https://marcotte.fr/media/flowers-optim/Marcotte_Flowers_1-optim.webp", // Used for SEO
   ogLanguage: "fr_FR", // Facebook Language
 
   // JSONLD / Manifest
@@ -20,25 +20,31 @@ const website = {
   // Business info, shared by llms.txt and the Florist JSON-LD
   founder: "Aïdan Marcotte",
   summary:
-    "Aïdan Marcotte is a floral designer based in Paris, creating arrangements for weddings, events, brands and private clients.",
+    "Aïdan Marcotte is a Paris-based floral designer specialising in bespoke flowers and installations for fashion brands, luxury events, editorial productions and private clients.",
   about:
-    "Marcotte works on bespoke floral design: event and wedding installations, seasonal bouquets, set and editorial styling, and regular arrangements for shops, restaurants and offices.",
-  neighbourhood: "[arrondissement / neighbourhood]", // TODO: studio location in Paris
+    "Services include floral design for fashion shows, brand activations, showroom displays, product launches, advertising campaigns, editorial photoshoots, set styling, weddings and private events. The studio also provides seasonal bouquets and regular floral arrangements for boutiques, retail spaces, hotels, restaurants and offices.",
   city: "Paris",
   region: "Île-de-France",
   country: "FR",
-  areaServed: "Paris and Île-de-France",
+  areaServed:
+    "Paris and Île-de-France, with projects across France and internationally on request",
   services: [
-    "weddings",
-    "events",
-    "brand & editorial",
-    "subscriptions",
-    "bouquets",
+    "Fashion shows",
+    "Brand activations",
+    "Showroom displays",
+    "Product launches",
+    "Advertising campaigns",
+    "Editorial photoshoots",
+    "Set styling",
+    "Weddings",
+    "Private events",
+    "Seasonal bouquets",
+    "Regular floral arrangements for boutiques, retail spaces, hotels, restaurants and offices",
   ],
   languages: ["French", "English"],
   email: "hello@marcotte.fr",
 
-  instagram: "https://instagram.com/marcotte",
+  instagram: "https://instagram.com/marcotte.paris",
   twitter: "", // Twitter Username
   facebook: "", // Facebook Site Name
   googleAnalyticsID: "",

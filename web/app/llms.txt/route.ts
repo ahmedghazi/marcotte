@@ -6,11 +6,14 @@ const content = `# ${website.title}
 
 > ${website.summary}
 
-${website.about} The studio is located in ${website.neighbourhood}, ${website.city}. Orders and quotes by email or Instagram.
+${website.about}
+
+Based in ${website.city}, the studio serves clients throughout ${website.areaServed}. Orders and quotes by email or Instagram.
 
 - Services: ${website.services.join(", ")}
-- Area: ${website.areaServed} (travel on request)
+- Area: ${website.areaServed}
 - Contact: ${website.email}
+- Instagram: @marcotte.paris
 - Languages: ${website.languages.join(", ")}
 
 ## Links
