@@ -41,12 +41,15 @@ header {
   }
   @media (max-width: variables.$md) {
     padding: 25px 33px;
+    padding: 20px;
     .inner {
       // justify-content: center;
     }
     .logo-marcotte {
       width: 189px;
       height: 17px;
+      width: 7em;
+      height: auto;
     }
     .btn-jardin img {
       // width: 97px;

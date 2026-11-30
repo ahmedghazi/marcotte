@@ -25,11 +25,19 @@ footer {
   }
   @media (max-width: variables.$md) {
     padding: 25px 33px;
+    padding: 20px;
+
     font-size: 0.9rem;
     .inner {
-      flex-direction: column;
-      align-items: flex-start;
-      // gap: var(--spacing-md);
+      align-items: flex-end;
+      p {
+        max-width: 8em;
+      }
+      ul {
+        flex-direction: column;
+        gap: 0;
+        // text-align: right;
+      }
     }
   }
 }
