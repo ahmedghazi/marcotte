@@ -29,7 +29,10 @@ footer {
 
     font-size: 0.9rem;
     .inner {
-      align-items: flex-end;
+      // align-items: flex-end;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--spacing-md);
       p {
         max-width: 8em;
       }

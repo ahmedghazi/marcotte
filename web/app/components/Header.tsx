@@ -40,7 +40,7 @@ export default function Header() {
 
         <button
           type='button'
-          className='btn-jardin'
+          className='btn-jardin hidden-sm'
           aria-pressed={active}
           // onClick={() => setActive(!active)}
           onMouseEnter={() => setActive(!active)}
