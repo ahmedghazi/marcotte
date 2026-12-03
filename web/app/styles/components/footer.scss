@@ -24,17 +24,22 @@ footer {
     margin: 0;
   }
   @media (max-width: variables.$md) {
-    padding: 25px 33px;
-    padding: 20px;
+    // padding: 25px 33px;
+    // padding: 20px;
+    padding: 21px 19px;
 
-    font-size: 0.9rem;
+    font-size: 0.75rem;
     .inner {
       // align-items: flex-end;
       flex-direction: column;
       align-items: flex-start;
-      gap: var(--spacing-md);
+      // gap: var(--spacing-md);
+      gap: 0;
       p {
-        max-width: 8em;
+        max-width: 11em;
+      }
+      a {
+        pointer-events: all;
       }
       ul {
         flex-direction: column;
